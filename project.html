@@ -1,21 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Project details from Feng Jiayi's portfolio.">
-  <title>Project | Feng Jiayi</title>
+  <meta name="description" content="Feng Jiayi 的作品详情。">
+  <title>作品详情｜FENG JIAYI</title>
   <link rel="stylesheet" href="./styles.css">
   <script src="./projects.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body class="detail-body">
-  <header class="detail-header"><a class="name" href="./index.html">FENG JIAYI</a><a class="return-link" href="./index.html#work">Back to portfolio</a></header>
+  <header class="detail-header">
+    <a class="name" href="./index.html" data-copy-label="网站名称">FENG JIAYI</a>
+    <div class="header-controls">
+      <a class="return-link" href="./index.html#work" data-copy-label="返回按钮">返回作品集</a>
+      <div class="language-picker" role="group" aria-label="语言切换" data-copy-aria="语言切换" hidden>
+        <button type="button" data-language="zh" lang="zh-CN">中文</button>
+        <button type="button" data-language="ja" lang="ja">日本語</button>
+        <button type="button" data-language="en" lang="en">English</button>
+      </div>
+    </div>
+  </header>
   <main class="detail-page">
-    <p id="project-category" class="category">PROJECT</p>
-    <h1 id="project-title">Project</h1>
-    <div class="detail-content"><p id="project-description">Select a project from the portfolio to view its details.</p></div>
-    <a class="button return-link" href="./index.html#work">Back to portfolio</a>
+    <p id="project-category" class="category">作品</p>
+    <h1 id="project-title">作品详情</h1>
+    <div id="project-description" class="detail-content"><p>从作品集选择一项作品查看详情。</p></div>
+    <a class="button return-link" href="./index.html#work" data-copy-label="返回按钮">返回作品集</a>
   </main>
 </body>
 </html>
